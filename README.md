@@ -40,4 +40,4 @@ Use **Settings > Apps** in Windows. Your saved boards stay. The settings stay to
 
 ---
 
-100% written with Claude AI. The parts made by others are listed in the program under **Settings > Licenses**.
+The idea for the program is by Todi. All programming is 100% Claude AI. The parts made by others are listed in the program under **Settings > Licenses**.
